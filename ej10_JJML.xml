@@ -1,0 +1,68 @@
+<!--Joseph de Jesús Marroquin de leon-->
+<!-- XML: versión y codificación -->
+<? xml version="1.0" encoding="UTF-8"?>
+<ProyectosDeDesarrolloDeSoftware><!-- elemento raiz -->
+    <grupos>
+        <!--nombre del grupo-->
+        <Nombre >"mr.Burger"</Nombre >
+        <!--objetivos del grupo-->
+        <Objetivos>"hacer un cajero automático de comida capaz de ayudarle a los cajeros a realizar su trabajo de manera eficiente y sencilla"</Objetivos>
+        <!--tecnologías utilizadas por el grupo-->
+        <TecnologíasUtilizadas>"python, mysql, git, github"</TecnologíasUtilizadas>
+        <!--miembros del grupo-->
+        <Miembros >"Joseph,Brandon,Daniel,Matom,Carlos,Abner"</Miembros >
+        <!--fecha de entrega del proyecto-->
+        <FechaDeEntrega>"2025-08-21"</FechaDeEntrega>
+    </grupos>
+    <grupos>
+        <!--nombre del grupo-->
+        <Nombre >"Q.ode"</Nombre >
+        <!--objetivos del grupo-->
+        <Objetivos>"Aplicacion con el propocito de ayudar a los estudiante que estan entrando a la universidad con informacion veridica"</Objetivos>
+        <!--tecnologías utilizadas por el grupo-->
+        <TecnologíasUtilizadas>"java swing, mysql, git, github"</TecnologíasUtilizadas>
+        <!--miembros del grupo-->
+        <Miembros >"Joseph,Juan David,Daniel,Valentino,Abner"</Miembros >
+        <!--fecha de entrega del proyecto-->
+        <FechaDeEntrega>"2025-08-21"</FechaDeEntrega>
+    </grupos>
+    <grupos>
+        <!--nombre del grupo-->
+        <Nombre >"Workbridge"</Nombre >
+        <!--objetivos del grupo-->
+        <Objetivos>"esta aplicacion tiene el objetivo de ayudar a las personas a encontrar oportunidades de trabajo de manera sencilla"</Objetivos>
+        <!--tecnologías utilizadas por el grupo-->
+        <TecnologíasUtilizadas>"java swing, mysql, git, github"</TecnologíasUtilizadas>
+        <!--miembros del grupo-->
+        <Miembros >"Matom,Andy,Oscar,Jonathan,Pernillo,Brandon"</Miembros >
+        <!--fecha de entrega del proyecto-->
+        <FechaDeEntrega>"2025-08-21"</FechaDeEntrega>
+    </grupos>
+    <grupos>
+        <!--nombre del grupo-->
+        <Nombre >"Kitsura"</Nombre >
+        <!--objetivos del grupo-->
+        <Objetivos>"aplicacion de aprendizaje con varios juegos de preguntas todas de cultura general"</Objetivos>
+        <!--tecnologías utilizadas por el grupo-->
+        <TecnologíasUtilizadas>"java swing, mysql, git, github"</TecnologíasUtilizadas>
+        <!--miembros del grupo-->
+        <Miembros >"sara,lesly,Mario,Carlos,Brandon,alessandra"</Miembros >
+        <!--fecha de entrega del proyecto-->
+        <FechaDeEntrega>"2025-08-21"</FechaDeEntrega>
+    </grupos>
+    <grupos>
+        <!--nombre del grupo-->
+        <Nombre >"NeoJacket"</Nombre >
+        <!--objetivos del grupo-->
+        <Objetivos>"banco en linea con el objetivo de facilitar las transacciones financieras de manera segura y eficiente"</Objetivos>
+        <!--tecnologías utilizadas por el grupo-->
+        <TecnologíasUtilizadas>"java swing, mysql, git, github"</TecnologíasUtilizadas>
+        <!--miembros del grupo-->
+        <Miembros >"antony,javier,karla,Brandon,Gallardo"</Miembros >
+        <!--fecha de entrega del proyecto-->
+        <FechaDeEntrega>"2025-08-21"</FechaDeEntrega>
+    </grupos>
+</ProyectosDeDesarrolloDeSoftware><!-- cierre del elemento raiz -->
+
+
+

@@ -1,0 +1,75 @@
+<!--Joseph de Jesús Marroquin de leon-->
+<!-- XML: versión y codificación -->
+<? xml version="1.0" encoding="UTF-8"?>
+<RecetaDePastel> <!-- elemento raiz -->
+    <Pasteles>
+        <pastel><!-- elemento hijo -->
+            <!--nombre del pastel-->
+            <nombre>"Pastel de Chocolate"</nombre>
+            <!--ingredientes del pastel-->
+            <ingredientes>"harina, cacao en polvo, azúcar, polvo para hornear, huevos, leche, aceite"</ingredientes>
+            <!--instrucciones para preparar el pastel-->
+            <instrucciones>"mezcla 2 tazas de harina, 1 taza de cacao en polvo, 2 tazas de azúcar, 1.5 cucharaditas de polvo para hornear, 
+                            2 huevos, 1 taza de leche y media taza de aceite. Hornea a 180°C por 35 minutos "
+            </instrucciones>
+            <tiempoDeCoccion>"35 minutos"</tiempoDeCoccion>
+            <nivelDeDificultad>"Fácil"</nivelDeDificultad>
+        </pastel>
+    </Pasteles>
+    <Pasteles><!-- elemento hijo -->
+        <pastel>
+        <!--nombre del pastel-->
+            <nombre>"Pastel de Vainilla"</nombre>
+            <!--ingredientes del pastel-->
+            <ingredientes>"harina, azúcar, huevos, leche, vainilla, polvo para hornear"</ingredientes>
+            <!--instrucciones para preparar el pastel-->
+            <instrucciones>"Para hacer un pastel de vainilla suave y esponjoso, mezcla 2 tazas y media de harina, 2 cucharaditas de polvo para hornear, y una pizca de sal. Bate 180 g de mantequilla 
+                            con 1 taza de azúcar, 4 huevos y vainilla. Añade los secos alternando con 1 taza de leche y hornea a 180°C por 40 minutos. "
+            </instrucciones>
+            <tiempoDeCoccion>"40 minutos"</tiempoDeCoccion>
+            <nivelDeDificultad>"Fácil"</nivelDeDificultad>
+        </pastel>
+    </Pasteles>
+    <Pasteles><!-- elemento hijo -->
+        <pastel>
+            <!--nombre del pastel-->
+            <nombre>"Pastel de 3 leches"</nombre>
+            <!--ingredientes del pastel-->
+            <ingredientes>"leche condensada, leche evaporada, crema, huevos, azúcar, harina"</ingredientes>
+            <!--instrucciones para preparar el pastel-->
+            <instrucciones>"Para hacer un clásico pastel de tres leches, hornea un bizcocho esponjoso con huevos, azúcar y harina. Luego, pica el pan frío y báñalo con una mezcla de leche condensada, 
+                            leche evaporada y crema. Por último, refrigéralo varias horas y decóralo con crema batida o chantillí."
+            </instrucciones>
+            <tiempoDeCoccion>"40 minutos"</tiempoDeCoccion>
+            <nivelDeDificultad>"Intermedio"</nivelDeDificultad>
+        </pastel>
+    </Pasteles>
+    <Pasteles><!-- elemento hijo -->
+        <pastel>
+            <!--nombre del pastel-->
+            <nombre>"Pastel de helado"</nombre>
+            <!--ingredientes del pastel-->
+            <ingredientes>"mantequilla derretida, 1.5 litros de helado, trozos de chocolate, nueces o galletas para decorar"</ingredientes>
+            <!--instrucciones para preparar el pastel-->
+            <instrucciones>"Para hacer un pastel de helado, primero prepara un bizcocho esponjoso y déjalo enfriar. Luego, corta el bizcocho en capas y coloca helado entre ellas. 
+                            Repite el proceso hasta formar varias capas. Finalmente, cubre el pastel con más helado y decóralo con chocolate rallado o frutas antes de congelarlo nuevamente."
+            </instrucciones>
+            <tiempoDeCoccion>"45 minutos"</tiempoDeCoccion>
+            <nivelDeDificultad>"Intermedio"</nivelDeDificultad>
+        </pastel>
+    </Pasteles>
+    <Pasteles><!-- elemento hijo -->
+        <pastel>
+            <!--nombre del pastel-->
+            <nombre>"Pastel geletina"</nombre>
+            <!--ingredientes del pastel-->
+            <ingredientes>"gelatina de sabores distintos, leche evaporada, leche condensada, grenetina hidratada"</ingredientes>
+            <!--instrucciones para preparar el pastel-->
+            <instrucciones>"disuelve 3 sobres de gelatina de sabores distintos en 2 tazas de agua caliente cada uno, cuaja en el refrigerador y córtalos en cubitos. 
+                            Licúa 1 lata de leche evaporada, 1 lata de leche condensada y 30 g de grenetina hidratada, vierte sobre los cubos en un molde engrasado y refrigera 2 horas.
+            </instrucciones>
+            <tiempoDeCoccion>"35 minutos"</tiempoDeCoccion>
+            <nivelDeDificultad>"Dificil"</nivelDeDificultad>
+        </pastel>
+    </Pasteles>
+</RecetaDePastel> <!-- cierre del elemento raiz -->

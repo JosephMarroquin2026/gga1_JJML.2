@@ -1,0 +1,80 @@
+<!--Joseph de Jesús Marroquin de leon-->
+<!-- XML: versión y codificación -->
+<? xml version="1.0" encoding="UTF-8"?>
+<TarjetasGraficas><!-- elemento raiz -->
+    <Tarjeta>
+        <!-- nombre de la tarjeta -->
+        <Fabricante>"NVIDIA"</Fabricante>
+        <!-- modelo de la tarjeta -->
+        <Modelo>"GTX 1080"</Modelo>
+        <!-- memoria de la tarjeta -->
+        <MemoriaVRAM>"8 GB"</MemoriaVRAM>
+        <!-- resolución máxima de la tarjeta -->
+        <ResoluciónMáxima>"4K"</ResoluciónMáxima>
+        <!-- puertos de conexión de la tarjeta -->
+        <PuertosDeConexión>"HDMI, DisplayPort, DVI"</PuertosDeConexión>
+    </Tarjeta>
+    <Tarjeta>
+        <!-- nombre de la tarjeta -->
+        <Fabricante>"NVIDIA"</Fabricante>
+        <!-- modelo de la tarjeta -->
+        <Modelo>"GTX 3080"</Modelo>
+        <!-- memoria de la tarjeta -->
+        <MemoriaVRAM>"10 GB"</MemoriaVRAM>
+        <!-- resolución máxima de la tarjeta -->
+        <ResoluciónMáxima>"4K"</ResoluciónMáxima>
+        <!-- puertos de conexión de la tarjeta -->
+        <PuertosDeConexión>"HDMI, DisplayPort, DVI"</PuertosDeConexión>
+    </Tarjeta>
+    <Tarjeta>
+        <!-- nombre de la tarjeta -->
+        <Fabricante>"Rysen"</Fabricante>
+        <!-- modelo de la tarjeta -->
+        <Modelo>"RX 6800 XT"</Modelo>
+        <!-- memoria de la tarjeta -->
+        <MemoriaVRAM>"10 GB"</MemoriaVRAM>
+        <!-- resolución máxima de la tarjeta -->
+        <ResoluciónMáxima>"4K"</ResoluciónMáxima>
+        <!-- puertos de conexión de la tarjeta -->
+        <PuertosDeConexión>"HDMI, DisplayPort, DVI"</PuertosDeConexión>
+    </Tarjeta>
+    <Tarjeta>
+        <!-- nombre de la tarjeta -->
+        <Fabricante>"NVIDIA"</Fabricante>
+        <!-- modelo de la tarjeta -->
+        <Modelo>"GTX 1080"</Modelo>
+        <!-- memoria de la tarjeta -->
+        <MemoriaVRAM>"8 GB"</MemoriaVRAM>
+        <!-- resolución máxima de la tarjeta -->
+        <ResoluciónMáxima>"4K"</ResoluciónMáxima>
+        <!-- puertos de conexión de la tarjeta -->
+        <PuertosDeConexión>"HDMI, DisplayPort, DVI"</PuertosDeConexión>
+    </Tarjeta>
+    <Tarjeta>
+        <!-- nombre de la tarjeta -->
+        <Fabricante>"AMD"</Fabricante>
+        <!-- modelo de la tarjeta -->
+        <Modelo>"RX 6800 XT"</Modelo>
+        <!-- memoria de la tarjeta -->
+        <MemoriaVRAM>"10 GB"</MemoriaVRAM>
+        <!-- resolución máxima de la tarjeta -->
+        <ResoluciónMáxima>"4K"</ResoluciónMáxima>
+        <!-- puertos de conexión de la tarjeta -->
+        <PuertosDeConexión>"HDMI, DisplayPort, DVI"</PuertosDeConexión>
+    </Tarjeta>
+    <Tarjeta>
+        <!-- nombre de la tarjeta -->
+        <Fabricante>"Rysen"</Fabricante>
+        <!-- modelo de la tarjeta -->
+        <Modelo>"Rx 7900 XTX"</Modelo>
+        <!-- memoria de la tarjeta -->
+        <MemoriaVRAM>"16 GB"</MemoriaVRAM>
+        <!-- resolución máxima de la tarjeta -->
+        <ResoluciónMáxima>"4K"</ResoluciónMáxima>
+        <!-- puertos de conexión de la tarjeta -->
+        <PuertosDeConexión>"HDMI, DisplayPort, DVI"</PuertosDeConexión>
+    </Tarjeta>
+</TarjetasGraficas> <!-- cierre del elemento raiz -->
+
+
+

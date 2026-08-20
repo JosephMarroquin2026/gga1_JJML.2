@@ -1,0 +1,75 @@
+<!--Joseph de Jesús Marroquin de leon-->
+<!-- XML: versión y codificación -->
+<? xml version="1.0" encoding="UTF-8"?>
+<RecetaDeEnsalada><!-- elemento raiz -->
+    <Ensaladas>
+        <ensalada><!-- elemento hijo -->
+            <!--nombre de la ensalada-->
+            <nombre>"Ensalada César"</nombre>
+            <!--ingredientes de la ensalada-->
+            <ingredientes>"lechuga, pollo a la parrilla, crutones, queso parmesano, aderezo César"</ingredientes>
+            <!--instrucciones para preparar la ensalada-->
+            <instrucciones>"lava y seca 2 tazas de lechuga. cocina 1 pechuga de pollo en una parrilla hasta que esté bien cocido 
+            y córtala en tiras. mezcla 1 taza de crutones con 1/2 taza de queso parmesano rallado. prepara el aderezo César siguiendo la receta tradicional."
+            </instrucciones>
+            <Calorías>"200 kcal"</Calorías>
+            <TipoDeEnsalada>"Ensalada salada"</TipoDeEnsalada>
+        </ensalada>
+    </Ensaladas>
+    <Ensaladas>
+        <ensalada><!-- elemento hijo -->
+            <!--nombre de la ensalada-->
+            <nombre>"Ensalada caprese"</nombre>
+            <!--ingredientes de la ensalada-->
+            <ingredientes>"lechuga, tomate, mozzarella, albahaca, aceite de oliva, vinagre balsámico"</ingredientes>
+            <!--instrucciones para preparar la ensalada-->
+            <instrucciones>"lava y seca 2 tazas de lechuga. corta 2 tomates en rodajas y 100 g de mozzarella en lonjas. coloca las capas en un plato 
+            y rociar con aceite de oliva y vinagre balsámico. adorna con hojas de albahaca."
+            </instrucciones>
+            <Calorías>"150 kcal"</Calorías>
+            <TipoDeEnsalada>"Ensalada salada"</TipoDeEnsalada>
+        </ensalada>
+    </Ensaladas>
+    <Ensaladas>
+        <ensalada><!-- elemento hijo -->
+            <!--nombre de la ensalada-->
+            <nombre>"Ensalada de frutas"</nombre>
+            <!--ingredientes de la ensalada-->
+            <ingredientes>"fresas, plátano, kiwi, uvas, naranja, miel"</ingredientes>
+            <!--instrucciones para preparar la ensalada-->
+            <instrucciones>"lava y corta 1 taza de fresas, 1 plátano en rodajas, 1 kiwi en cubos y 1/2 taza de uvas. 
+            mezcla todas las frutas en un bol y añade el jugo de 1 naranja y 1 cucharada de miel. refrigera antes de servir."
+            </instrucciones>
+            <Calorías>"120 kcal"</Calorías>
+            <TipoDeEnsalada>"Ensalada dulce"</TipoDeEnsalada>
+        </ensalada>
+    </Ensaladas>
+    <Ensaladas>
+        <ensalada><!-- elemento hijo -->
+            <!--nombre de la ensalada-->
+            <nombre>"Ensalada de pollo"</nombre>
+            <!--ingredientes de la ensalada-->
+            <ingredientes>"lechuga, pechuga de pollo, tomate, pepino, zanahoria, aderezo de tu elección"</ingredientes>
+            <!--instrucciones para preparar la ensalada-->
+            <instrucciones>"lava y seca 2 tazas de lechuga. cocina 1 pechuga de pollo a la parrilla y córtala en tiras. 
+            corta 1 tomate, 1 pepino y 1 zanahoria en rodajas. mezcla todos los ingredientes en un bol y añade el aderezo de tu elección."
+            </instrucciones>
+            <Calorías>"250 kcal"</Calorías>
+            <TipoDeEnsalada>"Ensalada de salada"</TipoDeEnsalada>
+        </ensalada>
+    </Ensaladas>
+    <Ensaladas>
+        <ensalada><!-- elemento hijo -->
+            <!--nombre de la ensalada-->
+            <nombre>"Ensalada de atún"</nombre>
+            <!--ingredientes de la ensalada-->
+            <ingredientes>"lechuga, atún enlatado, maíz, tomate, cebolla, aderezo de tu elección"</ingredientes>
+            <!--instrucciones para preparar la ensalada-->
+            <instrucciones>"lava y seca 2 tazas de lechuga. mezcla 1 lata de atún escurrido con 1/2 taza de maíz, 
+            1 tomate picado y 1/4 de cebolla picada. añade el aderezo de tu elección y mezcla bien."
+            </instrucciones>
+            <Calorías>"220 kcal"</Calorías>
+            <TipoDeEnsalada>"Ensalada de salada"</TipoDeEnsalada>
+        </ensalada>
+    </Ensaladas>
+</RecetaDeEnsalada> <!-- cierre del elemento raiz -->

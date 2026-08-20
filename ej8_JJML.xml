@@ -1,0 +1,88 @@
+<!--Joseph de Jesús Marroquin de leon-->
+<!-- XML: versión y codificación -->
+<? xml version="1.0" encoding="UTF-8"?>
+<RecetaDeSopa><!-- elemento raiz -->
+    <Sopas>
+        <sopa><!-- elemento hijo -->
+            <!--nombre de la sopa-->
+            <nombre>"Sopa de tomate"</nombre>
+            <!--ingredientes de la sopa-->
+            <ingredientes>"tomates, cebolla, ajo, caldo de verduras, aceite de oliva, sal, pimienta"</ingredientes>
+            <!--instrucciones para preparar la sopa-->
+            <instrucciones>"sofria 1 cebolla y 2 dientes de ajo en aceite de oliva. añade 4 tomates pelados y 1 litro de caldo de verduras. cocina a fuego lento durante 20 minutos. sazona con sal y pimienta."
+            </instrucciones>
+            <!--tiempo de preparación-->
+            <TiempoDePreparación>"20 minutos"</TiempoDePreparación>
+            <!--sabor de la sopa-->
+            <Sabor>"Sopa salada"</Sabor>
+        </sopa>
+    </Sopas>
+</RecetaDeSopa>
+<RecetaDeSopa>
+    <Sopas>
+        <sopa><!-- elemento hijo -->
+            <!--nombre de la sopa-->
+            <nombre>"Sopa de verduras"</nombre>
+            <!--ingredientes de la sopa-->
+            <ingredientes>"verduras de temporada, caldo de verduras, aceite de oliva, sal, pimienta"</ingredientes>
+            <!--instrucciones para preparar la sopa-->
+            <instrucciones>"lava y corta las verduras en trozos. sofria en aceite de oliva durante 5 minutos. añade 1 litro de caldo de verduras y cocina a fuego lento durante 30 minutos. sazona con sal y pimienta."
+            </instrucciones>
+            <!--tiempo de preparación-->
+            <TiempoDePreparación>"30 minutos"</TiempoDePreparación>
+            <!--sabor de la sopa-->
+            <Sabor>"Sopa salada"</Sabor>
+        </sopa>
+    </Sopas>
+</RecetaDeSopa>
+<RecetaDeSopa>
+    <Sopas>
+        <sopa><!-- elemento hijo -->
+            <!--nombre de la sopa-->
+            <nombre>"Sopa de fideos"</nombre>
+            <!--ingredientes de la sopa-->
+            <ingredientes>"fideos, caldo de verduras, aceite de oliva, sal, pimienta"</ingredientes>
+            <!--instrucciones para preparar la sopa-->
+            <instrucciones>"cocina 100 g de fideos en agua hirviendo durante 5 minutos. en otra olla, calienta 1 litro de caldo de verduras con un poco de aceite de oliva. añade los fideos cocidos y cocina a fuego lento durante 10 minutos. sazona con sal y pimienta."
+            </instrucciones>
+            <!--tiempo de preparación-->
+            <TiempoDePreparación>"30 minutos"</TiempoDePreparación>
+            <!--sabor de la sopa-->
+            <Sabor>"Sopa salada"</Sabor>
+        </sopa>
+    </Sopas>
+</RecetaDeSopa>
+<RecetaDeSopa>
+    <Sopas>
+        <sopa><!-- elemento hijo -->
+            <!--nombre de la sopa-->
+            <nombre>"Sopa de papa con huevos"</nombre>
+            <!--ingredientes de la sopa-->
+            <ingredientes>"papas, huevos, caldo de verduras, aceite de oliva, sal, pimienta"</ingredientes>
+            <!--instrucciones para preparar la sopa-->
+            <instrucciones>"pela y corta 3 papas en cubos. sofria en aceite de oliva durante 5 minutos. añade 1 litro de caldo de verduras y cocina a fuego lento durante 20 minutos. bate 2 huevos y añádelos a la sopa, removiendo constantemente hasta que se cocinen. sazona con sal y pimienta."
+            </instrucciones>
+            <!--tiempo de preparación-->
+            <TiempoDePreparación>"30 minutos"</TiempoDePreparación>
+            <!--sabor de la sopa-->
+            <Sabor>"Sopa salada"</Sabor>
+        </sopa>
+    </Sopas>
+</RecetaDeSopa>
+<RecetaDeSopa>
+    <Sopas>
+        <sopa><!-- elemento hijo -->
+            <!--nombre de la sopa-->
+            <nombre>"Sopa de ajo"</nombre>
+            <!--ingredientes de la sopa-->
+            <ingredientes>"ajo, caldo de verduras, aceite de oliva, sal, pimienta"</ingredientes>
+            <!--instrucciones para preparar la sopa-->
+            <instrucciones>"sofria 6 dientes de ajo picados en aceite de oliva durante 2 minutos. añade 1 litro de caldo de verduras y cocina a fuego lento durante 15 minutos. sazona con sal y pimienta."
+            </instrucciones>
+            <!--tiempo de preparación-->
+            <TiempoDePreparación>"30 minutos"</TiempoDePreparación>
+            <!--sabor de la sopa-->
+            <Sabor>"Sopa salada"</Sabor>
+        </sopa>
+    </Sopas>
+</RecetaDeSopa> <!-- cierre del elemento raiz -->
